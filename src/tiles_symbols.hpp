@@ -6,7 +6,7 @@ inline std::string_view lookup(std::string_view key) {
     if (key == "recheckWorkArea") return "Layout::CSpace::recheckWorkArea()";
     if (key == "windowAt") return "Desktop::CViewHitTester::windowAt(Hyprutils::Math::Vector2D const&, unsigned short, Hyprutils::Memory::CSharedPointer<Desktop::View::CWindow>) const";
     if (key == "rawWindowFocus") return "Desktop::CFocusState::rawWindowFocus(Hyprutils::Memory::CSharedPointer<Desktop::View::CWindow>, Desktop::eFocusReason, Hyprutils::Memory::CSharedPointer<CWLSurfaceResource>)";
-    if (key == "changeWorkspaceMonitor") return "Monitor::CMonitor::changeWorkspace(Hyprutils::Memory::CSharedPointer<Workspace::CHLWorkspace> const&, bool, bool, bool)";
+    if (key == "changeWorkspaceMonitor") return "Monitor::CMonitor::changeWorkspace(Hyprutils::Memory::CSharedPointer<Workspace::CHLWorkspace> const&, Monitor::eWorkspaceChangeProps)";
     if (key == "isVisibleNotCovered") return "Workspace::CHLWorkspace::isVisibleNotCovered() const";
     if (key == "renderWindow") return "Render::IHyprRenderer::renderWindow(Render::CRenderContext&, Hyprutils::Memory::CSharedPointer<Desktop::View::CWindow>, Hyprutils::Memory::CSharedPointer<Monitor::CMonitor>, Render::SWindowRenderPresentation const&, std::chrono::time_point<std::chrono::_V2::steady_clock, std::chrono::duration<long, std::ratio<1l, 1000000000l> > > const&, bool, Render::eRenderPassMode, bool, bool)";
     if (key == "renderWorkspaceWindows") return "Render::IHyprRenderer::renderWorkspaceWindows(Render::CRenderContext&, Hyprutils::Memory::CSharedPointer<Monitor::CMonitor>, Hyprutils::Memory::CSharedPointer<Workspace::CHLWorkspace>, std::chrono::time_point<std::chrono::_V2::steady_clock, std::chrono::duration<long, std::ratio<1l, 1000000000l> > > const&, Render::eSceneMode)";
@@ -25,11 +25,11 @@ inline std::string_view lookup(std::string_view key) {
     if (key == "moveInDirection") return "Config::Actions::moveInDirection(Math::eDirection, std::optional<Hyprutils::Memory::CSharedPointer<Desktop::View::CWindow> >)";
     if (key == "moveWorkspaceToMonitor") return "State::Workspace::CPlacementController::moveWorkspaceToMonitor(Hyprutils::Memory::CSharedPointer<Workspace::CHLWorkspace>, Hyprutils::Memory::CSharedPointer<Monitor::CMonitor>, bool, bool, bool) const";
     if (key == "swapActiveWorkspaces") return "State::Workspace::CPlacementController::swapActiveWorkspaces(Hyprutils::Memory::CSharedPointer<Monitor::CMonitor>, Hyprutils::Memory::CSharedPointer<Monitor::CMonitor>) const";
-    if (key == "begin") return "CUnifiedWorkspaceSwipeGesture::begin(Hyprutils::Memory::CSharedPointer<Monitor::CMonitor>)";
-    if (key == "update") return "CUnifiedWorkspaceSwipeGesture::update(double)";
-    if (key == "end") return "CUnifiedWorkspaceSwipeGesture::end()";
-    if (key == "cancel") return "CUnifiedWorkspaceSwipeGesture::cancel()";
-    if (key == "mouseMoveUnified") return "CInputManager::mouseMoveUnified(unsigned int, bool, bool, std::optional<Hyprutils::Math::Vector2D>, bool)";
+    if (key == "begin") return "Input::CUnifiedWorkspaceSwipeGesture::begin(Hyprutils::Memory::CSharedPointer<Monitor::CMonitor>)";
+    if (key == "update") return "Input::CUnifiedWorkspaceSwipeGesture::update(double)";
+    if (key == "end") return "Input::CUnifiedWorkspaceSwipeGesture::end()";
+    if (key == "cancel") return "Input::CUnifiedWorkspaceSwipeGesture::cancel()";
+    if (key == "mouseMoveUnified") return "Input::CInputManager::mouseMoveUnified(unsigned int, bool, bool, std::optional<Hyprutils::Math::Vector2D>, bool)";
     if (key == "hasFullscreenWorkspace") return "Fullscreen::CFullscreenController::hasFullscreen(Hyprutils::Memory::CSharedPointer<Workspace::CHLWorkspace>, std::optional<bool>)";
     if (key == "fullscreenModesWorkspace") return "Fullscreen::CFullscreenController::getFullscreenModes(Hyprutils::Memory::CSharedPointer<Workspace::CHLWorkspace>, std::optional<bool>)";
     if (key == "fullscreenWindowWorkspace") return "Fullscreen::CFullscreenController::getFullscreenWindow(Hyprutils::Memory::CSharedPointer<Workspace::CHLWorkspace>, std::optional<bool>)";
